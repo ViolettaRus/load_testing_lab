@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виртуальный экспериментальный стенд</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        button { padding: 10px 15px; margin: 5px; cursor: pointer; }
+        #result { margin-top: 20px; padding: 15px; border: 1px solid #ddd; background: #f9f9f9; }
+        .server-info { color: #007bff; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Виртуальный экспериментальный стенд</h1>
+    <p>Тестирование балансировки нагрузки и ограничений ресурсов</p>
+    
+    <div>
+        <button onclick="checkHealth()">Проверить статус бэкенда</button>
+        <button onclick="loadPosts()">Загрузить посты</button>
+        <button onclick="testLoadBalancing()">Тест балансировки (10 запросов)</button>
+    </div>
+    
+    <div id="result"></div>
+
+    <script>
+        async function checkHealth() {
+            try {
+                const response = await fetch('/api/health');
+                const data = await response.json();
+                showResult('Статус бэкенда:', data);
+            } catch (error) {
+                showResult('Ошибка:', error.message);
+            }
+        }
+
+        async function loadPosts() {
+            try {
+                const response = await fetch('/api/posts');
+                const data = await response.json();
+                showResult('Данные из БД:', data);
+            } catch (error) {
+                showResult('Ошибка:', error.message);
+            }
+        }
+
+        async function testLoadBalancing() {
+            const results = [];
+            for (let i = 1; i <= 10; i++) {
+                try {
+                    const response = await fetch('/api/health');
+                    const data = await response.json();
+                    results.push(`${i}. Сервер: <span class="server-info">${data.container_id}</span>`);
+                } catch (error) {
+                    results.push(`${i}. Ошибка: ${error.message}`);
+                }
+            }
+            showResult('Тест балансировки нагрузки (10 запросов):', results.join('<br>'));
+        }
+
+        function showResult(title, data) {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = `
+                <h3>${title}</h3>
+                <pre>${typeof data === 'string' ? data : JSON.stringify(data, null, 2)}</pre>
+            `;
+        }
+
+        // Автоматическая проверка при загрузке
+        window.onload = checkHealth;
+    </script>
+</body>
+</html>
+
+

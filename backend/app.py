@@ -51,7 +51,7 @@ def init_database():
     except Exception as e:
         print(f"Ошибка инициализации БД: {e}")
 
-@app.route('/')
+@app.route('/api')
 def home():
     return jsonify({
         "message": "Backend API работает",

@@ -55,22 +55,48 @@ services:
           cpus: '0.3'
           memory: 256M
 
-  # Nginx (Балансировщик нагрузки и фронтенд)
-  nginx:
+  # Nginx (балансировщик между экземплярами backend)
+  backend_lb:
     image: nginx:alpine
-    ports:
-      - "8080:80"  # Используем порт 8080 чтобы избежать конфликтов
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
-      - ./nginx/html:/usr/share/nginx/html:ro
     depends_on:
       - backend1
       - backend2
     deploy:
       resources:
         limits:
+          cpus: '0.15'
+          memory: 96M
+
+  # Фронтенд (статический контент + проксирование API к backend_lb)
+  frontend:
+    image: nginx:alpine
+    volumes:
+      - ./frontend/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./frontend/html:/usr/share/nginx/html:ro
+    depends_on:
+      - backend_lb
+    deploy:
+      resources:
+        limits:
           cpus: '0.2'
           memory: 128M
+
+  # Внешний прокси Nginx
+  proxy:
+    image: nginx:alpine
+    ports:
+      - "8080:80"  # Используем порт 8080 чтобы избежать конфликтов
+    volumes:
+      - ./proxy/nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - frontend
+    deploy:
+      resources:
+        limits:
+          cpus: '0.1'
+          memory: 64M
 
 volumes:
   db_data:

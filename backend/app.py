@@ -65,7 +65,6 @@ def health():
         "status": "OK",
         "service": "backend",
         "container_id": socket.gethostname(),
-        "architecture": "ARM64",
         "timestamp": datetime.now().isoformat()
     })
 

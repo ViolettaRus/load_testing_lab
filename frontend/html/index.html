@@ -3,72 +3,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Виртуальный экспериментальный стенд</title>
+    <title>LoadLab Console</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 40px; }
-        button { padding: 10px 15px; margin: 5px; cursor: pointer; }
-        #result { margin-top: 20px; padding: 15px; border: 1px solid #ddd; background: #f9f9f9; }
-        .server-info { color: #007bff; font-weight: bold; }
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap');
+
+        :root {
+            color-scheme: dark;
+            --bg: #05070e;
+            --surface: rgba(13, 17, 33, 0.85);
+            --accent: #7b5cff;
+            --accent-2: #29c2ff;
+            --text: #f5f7ff;
+            --muted: #9aa4c3;
+            --border: rgba(255, 255, 255, 0.08);
+            --shadow: 0 20px 60px rgba(6, 9, 18, 0.8);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #101b3a 0%, #05070e 55%, #030408 100%);
+            font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px;
+        }
+
+        .wrap {
+            width: min(1200px, 100%);
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            backdrop-filter: blur(18px);
+        }
+
+        header {
+            padding: 36px 48px 20px;
+            border-bottom: 1px solid var(--border);
+            background: linear-gradient(135deg, rgba(123, 92, 255, 0.25), rgba(41, 194, 255, 0.12));
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(28px, 4vw, 36px);
+            letter-spacing: 0.08em;
+        }
+
+        header p {
+            margin: 12px 0 0;
+            color: var(--muted);
+            max-width: 640px;
+            line-height: 1.6;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            padding: 32px 48px 48px;
+        }
+
+        section {
+            background: rgba(7, 10, 22, 0.8);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        section h2 {
+            margin: 0;
+            font-size: 18px;
+            color: var(--accent-2);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            letter-spacing: 0.08em;
+        }
+
+        section p {
+            margin: 0;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        button {
+            padding: 14px 18px;
+            border: none;
+            border-radius: 14px;
+            font-size: 15px;
+            font-weight: 600;
+            font-family: inherit;
+            color: var(--text);
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
+        }
+
+        button.secondary {
+            background: rgba(123, 92, 255, 0.25);
+            border: 1px solid rgba(123, 92, 255, 0.4);
+        }
+
+        button.alert {
+            background: linear-gradient(135deg, #ff6b6b, #f3a712);
+        }
+
+        button:hover {
+            transform: translateY(-2px) scale(1.005);
+            box-shadow: 0 12px 25px rgba(41, 194, 255, 0.3);
+        }
+
+        button:active {
+            transform: translateY(1px);
+        }
+
+        #result {
+            grid-column: 1 / -1;
+            min-height: 220px;
+            background: rgba(1, 3, 12, 0.8);
+        }
+
+        #result h3 {
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        pre {
+            margin: 0;
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-family: 'JetBrains Mono', Menlo, Consolas, monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            padding: 18px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 720px) {
+            body {
+                padding: 16px;
+            }
+            header, main {
+                padding: 24px;
+            }
+        }
     </style>
 </head>
 <body>
-    <h1>🧪 Виртуальный экспериментальный стенд</h1>
-    <p>Тестирование балансировки нагрузки и ограничений ресурсов</p>
-    
-    <div>
-        <button onclick="checkHealth()">🔄 Проверить статус бэкенда</button>
-        <button onclick="loadPosts()">📝 Загрузить посты</button>
-        <button onclick="testLoadBalancing()">⚖️ Тест балансировки (10 запросов)</button>
+    <div class="wrap">
+        <header>
+            <h1>LoadLab Console</h1>
+            <p>Контрольная панель цепочки nginx → frontend → nginx → backend → DB. Управляйте проверками, следите за балансировкой и анализируйте ответы сервисов.</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Здоровье цепочки</h2>
+                <p>Проверка доступности backend через балансировщик и фронтенд-прокси.</p>
+                <button onclick="checkHealth()">Сканировать состояние</button>
+            </section>
+
+            <section>
+                <h2>Данные из БД</h2>
+                <p>Запрос к `/api/posts`, который проходит через все уровни конфигурации.</p>
+                <button class="secondary" onclick="loadPosts()">Загрузить посты</button>
+            </section>
+
+            <section>
+                <h2>Балансировщик</h2>
+                <p>Выполняет 10 обращений к `/api/health`, чтобы показать распределение по backend1/backend2.</p>
+                <button class="alert" onclick="testLoadBalancing()">Тестировать балансировку</button>
+            </section>
+
+            <section id="result">
+                <h3>OUTPUT</h3>
+                <pre id="resultContent">Ожидание действий оператора…</pre>
+            </section>
+        </main>
     </div>
-    
-    <div id="result"></div>
 
     <script>
         async function checkHealth() {
-            try {
-                const response = await fetch('/api/health');
-                const data = await response.json();
-                showResult('Статус бэкенда:', data);
-            } catch (error) {
-                showResult('Ошибка:', error.message);
-            }
+            await handleRequest('/api/health', 'Статус');
         }
 
         async function loadPosts() {
-            try {
-                const response = await fetch('/api/posts');
-                const data = await response.json();
-                showResult('Данные из БД:', data);
-            } catch (error) {
-                showResult('Ошибка:', error.message);
-            }
+            await handleRequest('/api/posts', 'Ответ БД');
         }
 
         async function testLoadBalancing() {
-            const results = [];
+            const lines = [];
             for (let i = 1; i <= 10; i++) {
                 try {
-                    const response = await fetch('/api/health');
-                    const data = await response.json();
-                    results.push(`${i}. Сервер: <span class="server-info">${data.container_id}</span>`);
+                    const res = await fetch('/api/health');
+                    const data = await res.json();
+                    lines.push(`${i}. backend: ${data.container_id ?? 'неизвестно'}`);
                 } catch (error) {
-                    results.push(`${i}. Ошибка: ${error.message}`);
+                    lines.push(`${i}. ошибка: ${error.message}`);
                 }
             }
-            showResult('Тест балансировки нагрузки (10 запросов):', results.join('<br>'));
+            showResult('Балансировщик', lines.join('\n'));
         }
 
-        function showResult(title, data) {
-            const resultDiv = document.getElementById('result');
-            resultDiv.innerHTML = `
-                <h3>${title}</h3>
-                <pre>${typeof data === 'string' ? data : JSON.stringify(data, null, 2)}</pre>
-            `;
+        async function handleRequest(path, label) {
+            try {
+                const response = await fetch(path);
+                const data = await response.json();
+                showResult(label, JSON.stringify(data, null, 2));
+            } catch (error) {
+                showResult('Ошибка', error.message);
+            }
         }
 
-        // Автоматическая проверка при загрузке
-        window.onload = checkHealth;
+        function showResult(title, payload) {
+            document.querySelector('#result h3').textContent = title.toUpperCase();
+            document.getElementById('resultContent').textContent = payload;
+        }
+
+        window.addEventListener('load', checkHealth);
     </script>
 </body>
 </html>
+
 

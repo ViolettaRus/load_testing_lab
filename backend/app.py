@@ -2,6 +2,7 @@ from flask import Flask, jsonify, request
 import psycopg2
 import os
 import socket
+import time
 from datetime import datetime
 
 app = Flask(__name__)
@@ -20,36 +21,6 @@ def get_db_connection():
         password=DB_PASS
     )
     return conn
-
-def init_database():
-    """Инициализация базы данных при первом запуске"""
-    try:
-        conn = get_db_connection()
-        cur = conn.cursor()
-        # Создаем таблицу если она не существует
-        cur.execute('''
-            CREATE TABLE IF NOT EXISTS posts (
-                id SERIAL PRIMARY KEY,
-                title VARCHAR(100) NOT NULL,
-                content TEXT,
-                created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-            )
-        ''')
-        # Добавляем тестовые данные
-        cur.execute('SELECT COUNT(*) FROM posts')
-        count = cur.fetchone()[0]
-        if count == 0:
-            cur.execute('''
-                INSERT INTO posts (title, content) VALUES
-                ('Первая запись', 'Это содержимое первой записи блога'),
-                ('Тест балансировки', 'Эта запись используется для тестирования балансировщика нагрузки')
-            ''')
-        conn.commit()
-        cur.close()
-        conn.close()
-        print("База данных инициализирована успешно")
-    except Exception as e:
-        print(f"Ошибка инициализации БД: {e}")
 
 @app.route('/api')
 def home():
@@ -75,7 +46,7 @@ def posts():
         try:
             conn = get_db_connection()
             cur = conn.cursor()
-            cur.execute('SELECT id, title, content, created_at FROM posts ORDER BY created_at DESC;')
+            cur.execute('SELECT id, title, content, created_at FROM posts ORDER BY created_at DESC LIMIT 100;')
             posts = cur.fetchall()
             cur.close()
             conn.close()
@@ -200,7 +171,5 @@ def stats():
 
 # Инициализация БД при запуске
 if __name__ == '__main__':
-    print("Инициализация базы данных...")
-    init_database()
     print("Запуск Flask приложения...")
     app.run(host='0.0.0.0', port=5000, debug=True)

@@ -1,0 +1,571 @@
+[
+  {
+    "timestamp": 1765205095.8503587,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "263M",
+      "backend_replicas": 2,
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.176414554299329,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "199M"
+    },
+    "fitness": 9.476081307065934,
+    "metrics": {
+      "rps": 9.476081307065934,
+      "total_requests": 85,
+      "total_failures": 1,
+      "failure_rate": 1.1764705882352942,
+      "avg_response_time": 17.746331894030686,
+      "median_response_time": 17.0,
+      "p95_response_time": 29.0,
+      "p99_response_time": 34.0,
+      "min_response_time": 2.9296110151335597,
+      "max_response_time": 34.47750798659399,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205141.0724206,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "263M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.176414554299329,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "199M"
+    },
+    "fitness": 8.865569501477529,
+    "metrics": {
+      "rps": 8.865569501477529,
+      "total_requests": 78,
+      "total_failures": 1,
+      "failure_rate": 1.282051282051282,
+      "avg_response_time": 17.852712320372795,
+      "median_response_time": 19.0,
+      "p95_response_time": 29.0,
+      "p99_response_time": 34.0,
+      "min_response_time": 3.0284380191005766,
+      "max_response_time": 34.177465015091,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205186.709497,
+    "config": {
+      "backend_cpu": 0.9152203978533153,
+      "backend_memory": "489M",
+      "db_cpu": 0.7246649080231242,
+      "db_memory": "522M",
+      "nginx_cpu": 0.45119442074844984,
+      "nginx_memory": "81M",
+      "frontend_cpu": 0.3799294449115569,
+      "frontend_memory": "97M"
+    },
+    "fitness": 8.56618524556652,
+    "metrics": {
+      "rps": 8.56618524556652,
+      "total_requests": 76,
+      "total_failures": 1,
+      "failure_rate": 1.3157894736842104,
+      "avg_response_time": 17.51282265697802,
+      "median_response_time": 18.0,
+      "p95_response_time": 28.0,
+      "p99_response_time": 41.0,
+      "min_response_time": 2.814929001033306,
+      "max_response_time": 40.61009400174953,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205232.112086,
+    "config": {
+      "backend_cpu": 0.9022968177605345,
+      "backend_memory": "146M",
+      "db_cpu": 0.8551515538971945,
+      "db_memory": "499M",
+      "nginx_cpu": 0.22918575669283323,
+      "nginx_memory": "211M",
+      "frontend_cpu": 0.4797350866587927,
+      "frontend_memory": "199M"
+    },
+    "fitness": 9.041202197882736,
+    "metrics": {
+      "rps": 9.041202197882736,
+      "total_requests": 81,
+      "total_failures": 3,
+      "failure_rate": 3.7037037037037033,
+      "avg_response_time": 18.020855667814036,
+      "median_response_time": 18.0,
+      "p95_response_time": 28.0,
+      "p99_response_time": 36.0,
+      "min_response_time": 2.7484399906825274,
+      "max_response_time": 35.92359600588679,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205278.1308284,
+    "config": {
+      "backend_cpu": 0.8595885855702965,
+      "backend_memory": "171M",
+      "db_cpu": 0.5711914016099662,
+      "db_memory": "315M",
+      "nginx_cpu": 0.34946521131743946,
+      "nginx_memory": "167M",
+      "frontend_cpu": 0.1626789281779038,
+      "frontend_memory": "199M"
+    },
+    "fitness": 8.123468434749203,
+    "metrics": {
+      "rps": 8.123468434749203,
+      "total_requests": 70,
+      "total_failures": 3,
+      "failure_rate": 4.285714285714286,
+      "avg_response_time": 17.329294043260493,
+      "median_response_time": 18.0,
+      "p95_response_time": 31.0,
+      "p99_response_time": 48.0,
+      "min_response_time": 3.5545610007829964,
+      "max_response_time": 48.081418994115666,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205323.7929869,
+    "config": {
+      "backend_cpu": 0.35337907551146386,
+      "backend_memory": "177M",
+      "db_cpu": 0.6568748248373697,
+      "db_memory": "411M",
+      "nginx_cpu": 0.20617690269697891,
+      "nginx_memory": "111M",
+      "frontend_cpu": 0.4468540890504372,
+      "frontend_memory": "156M"
+    },
+    "fitness": 8.344584032214701,
+    "metrics": {
+      "rps": 8.344584032214701,
+      "total_requests": 73,
+      "total_failures": 1,
+      "failure_rate": 1.36986301369863,
+      "avg_response_time": 17.992681054213428,
+      "median_response_time": 18.0,
+      "p95_response_time": 30.0,
+      "p99_response_time": 38.0,
+      "min_response_time": 3.3210069814231247,
+      "max_response_time": 38.46446401439607,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205379.5943851,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 9.307123091678088,
+    "metrics": {
+      "rps": 9.307123091678088,
+      "total_requests": 80,
+      "total_failures": 1,
+      "failure_rate": 1.25,
+      "avg_response_time": 19.097784550467622,
+      "median_response_time": 19.0,
+      "p95_response_time": 30.0,
+      "p99_response_time": 88.0,
+      "min_response_time": 3.3188429952133447,
+      "max_response_time": 88.45334997749887,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205434.7120667,
+    "config": {
+      "backend_cpu": 0.14407439759592686,
+      "backend_memory": "266M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "256M",
+      "nginx_cpu": 0.3901387121037655,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 8.371002198673072,
+    "metrics": {
+      "rps": 8.371002198673072,
+      "total_requests": 74,
+      "total_failures": 1,
+      "failure_rate": 1.3513513513513513,
+      "avg_response_time": 39.72650859331888,
+      "median_response_time": 24.0,
+      "p95_response_time": 100.0,
+      "p99_response_time": 100.0,
+      "min_response_time": 3.4218600194435567,
+      "max_response_time": 103.63031999440864,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205490.4300654,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 8.886066673772815,
+    "metrics": {
+      "rps": 8.886066673772815,
+      "total_requests": 80,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 36.763675190741196,
+      "median_response_time": 20.0,
+      "p95_response_time": 94.0,
+      "p99_response_time": 120.0,
+      "min_response_time": 3.345872013596818,
+      "max_response_time": 115.68596301367506,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765205536.0484123,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.36360981991261176,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "199M"
+    },
+    "fitness": 9.002724995501799,
+    "metrics": {
+      "rps": 9.002724995501799,
+      "total_requests": 81,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 19.322648752957903,
+      "median_response_time": 19.0,
+      "p95_response_time": 31.0,
+      "p99_response_time": 51.0,
+      "min_response_time": 3.626429010182619,
+      "max_response_time": 50.95201299991459,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765205591.334837,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "352M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 9.70395113799712,
+    "metrics": {
+      "rps": 9.70395113799712,
+      "total_requests": 87,
+      "total_failures": 2,
+      "failure_rate": 2.2988505747126435,
+      "avg_response_time": 26.950550161572387,
+      "median_response_time": 19.0,
+      "p95_response_time": 98.0,
+      "p99_response_time": 100.0,
+      "min_response_time": 3.0213840072974563,
+      "max_response_time": 104.33195700170472,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205646.5585918,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "207M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.3969312184175319,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 7.982524819975715,
+    "metrics": {
+      "rps": 7.982524819975715,
+      "total_requests": 71,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 31.247029492949647,
+      "median_response_time": 20.0,
+      "p95_response_time": 97.0,
+      "p99_response_time": 100.0,
+      "min_response_time": 2.8747149917762727,
+      "max_response_time": 99.74302997579798,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765205702.6411738,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "352M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "147M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "251M"
+    },
+    "fitness": 8.73795526015322,
+    "metrics": {
+      "rps": 8.73795526015322,
+      "total_requests": 78,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 23.897870704203317,
+      "median_response_time": 18.0,
+      "p95_response_time": 99.0,
+      "p99_response_time": 110.0,
+      "min_response_time": 3.1929170072544366,
+      "max_response_time": 105.9236669971142,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765205748.6053965,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.36360981991261176,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "96M"
+    },
+    "fitness": 9.770338871492132,
+    "metrics": {
+      "rps": 9.770338871492132,
+      "total_requests": 88,
+      "total_failures": 1,
+      "failure_rate": 1.1363636363636365,
+      "avg_response_time": 18.1672738065324,
+      "median_response_time": 19.0,
+      "p95_response_time": 25.0,
+      "p99_response_time": 32.0,
+      "min_response_time": 3.237336000893265,
+      "max_response_time": 31.967652001185343,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205793.8775516,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "645M",
+      "nginx_cpu": 0.36360981991261176,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "96M"
+    },
+    "fitness": 8.28943654179633,
+    "metrics": {
+      "rps": 8.28943654179633,
+      "total_requests": 74,
+      "total_failures": 3,
+      "failure_rate": 4.054054054054054,
+      "avg_response_time": 17.483882484501354,
+      "median_response_time": 18.0,
+      "p95_response_time": 30.0,
+      "p99_response_time": 49.0,
+      "min_response_time": 3.4595750039443374,
+      "max_response_time": 49.06947899144143,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205838.9334445,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.36360981991261176,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "192M"
+    },
+    "fitness": 8.879233369546823,
+    "metrics": {
+      "rps": 8.879233369546823,
+      "total_requests": 80,
+      "total_failures": 3,
+      "failure_rate": 3.75,
+      "avg_response_time": 17.273393713185214,
+      "median_response_time": 18.0,
+      "p95_response_time": 29.0,
+      "p99_response_time": 34.0,
+      "min_response_time": 2.567896997788921,
+      "max_response_time": 33.97764699184336,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765205893.8098633,
+    "config": {
+      "backend_cpu": 0.47237144201954884,
+      "backend_memory": "352M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "1023M",
+      "nginx_cpu": 0.3370489023295323,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "96M"
+    },
+    "fitness": 8.988976883122746,
+    "metrics": {
+      "rps": 8.988976883122746,
+      "total_requests": 81,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 20.16639621191037,
+      "median_response_time": 18.0,
+      "p95_response_time": 39.0,
+      "p99_response_time": 97.0,
+      "min_response_time": 2.994634007336572,
+      "max_response_time": 97.38074900815263,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765205938.796958,
+    "config": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "fitness": 9.225425201593294,
+    "metrics": {
+      "rps": 9.225425201593294,
+      "total_requests": 83,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 20.044671314072808,
+      "median_response_time": 18.0,
+      "p95_response_time": 33.0,
+      "p99_response_time": 82.0,
+      "min_response_time": 3.491354000288993,
+      "max_response_time": 81.87733500381,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765206059.6244528,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "263M",
+      "backend_replicas": 2,
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.176414554299329,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "199M"
+    },
+    "fitness": 8.825856575509215,
+    "metrics": {
+      "rps": 8.825856575509215,
+      "total_requests": 79,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 19.934310366346537,
+      "median_response_time": 20.0,
+      "p95_response_time": 35.0,
+      "p99_response_time": 52.0,
+      "min_response_time": 4.040175990667194,
+      "max_response_time": 52.44203098118305,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765206105.0934849,
+    "config": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "263M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.176414554299329,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "199M"
+    },
+    "fitness": 9.209144555117776,
+    "metrics": {
+      "rps": 9.209144555117776,
+      "total_requests": 83,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 19.060653709408165,
+      "median_response_time": 20.0,
+      "p95_response_time": 31.0,
+      "p99_response_time": 37.0,
+      "min_response_time": 4.301665001548827,
+      "max_response_time": 37.42898002383299,
+      "valid": true
+    }
+  },
+  {
+    "timestamp": 1765206151.3629951,
+    "config": {
+      "backend_cpu": 0.7899542565348486,
+      "backend_memory": "173M",
+      "db_cpu": 0.6874874765597029,
+      "db_memory": "657M",
+      "nginx_cpu": 0.22575881585108637,
+      "nginx_memory": "171M",
+      "frontend_cpu": 0.4647122902532651,
+      "frontend_memory": "124M"
+    },
+    "fitness": 8.22111957527771,
+    "metrics": {
+      "rps": 8.22111957527771,
+      "total_requests": 74,
+      "total_failures": 0,
+      "failure_rate": 0.0,
+      "avg_response_time": 19.821435148195313,
+      "median_response_time": 20.0,
+      "p95_response_time": 36.0,
+      "p99_response_time": 49.0,
+      "min_response_time": 3.548415028490126,
+      "max_response_time": 49.36547199031338,
+      "valid": true
+    }
+  }
+]

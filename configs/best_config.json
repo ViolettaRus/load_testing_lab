@@ -1,0 +1,7 @@
+{
+  "shared_buffers": "147MB",
+  "work_mem": "29MB",
+  "max_connections": 20,
+  "effective_cache_size": "404MB",
+  "maintenance_work_mem": "64MB"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "generation": 0,
+    "best_fitness": 0.0,
+    "avg_fitness": 0.0,
+    "best_individual": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "best_metrics": {
+      "error": "work_mem должен быть от 4MB до 16MB (текущее: 32MB)"
+    }
+  },
+  {
+    "generation": 1,
+    "best_fitness": 0.0,
+    "avg_fitness": 0.0,
+    "best_individual": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "best_metrics": {
+      "error": "work_mem должен быть от 4MB до 16MB (текущее: 32MB)"
+    }
+  }
+]

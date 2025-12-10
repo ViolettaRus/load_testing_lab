@@ -1,0 +1,86 @@
+[
+  {
+    "generation": 0,
+    "best_fitness": 9.307123091678088,
+    "avg_fitness": 8.70802208392813,
+    "best_individual": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "best_metrics": {
+      "rps": 9.307123091678088,
+      "total_requests": 80,
+      "total_failures": 1,
+      "failure_rate": 1.25,
+      "avg_response_time": 19.097784550467622,
+      "median_response_time": 19.0,
+      "p95_response_time": 30.0,
+      "p99_response_time": 88.0,
+      "min_response_time": 3.3188429952133447,
+      "max_response_time": 88.45334997749887,
+      "valid": false
+    }
+  },
+  {
+    "generation": 1,
+    "best_fitness": 9.70395113799712,
+    "avg_fitness": 9.052011715917605,
+    "best_individual": {
+      "backend_cpu": 0.7835587730990905,
+      "backend_memory": "352M",
+      "db_cpu": 0.25959323120211586,
+      "db_memory": "626M",
+      "nginx_cpu": 0.37703954183599553,
+      "nginx_memory": "223M",
+      "frontend_cpu": 0.4461333163610296,
+      "frontend_memory": "103M"
+    },
+    "best_metrics": {
+      "rps": 9.70395113799712,
+      "total_requests": 87,
+      "total_failures": 2,
+      "failure_rate": 2.2988505747126435,
+      "avg_response_time": 26.950550161572387,
+      "median_response_time": 19.0,
+      "p95_response_time": 98.0,
+      "p99_response_time": 100.0,
+      "min_response_time": 3.0213840072974563,
+      "max_response_time": 104.33195700170472,
+      "valid": false
+    }
+  },
+  {
+    "generation": 2,
+    "best_fitness": 9.770338871492132,
+    "avg_fitness": 9.134836045495726,
+    "best_individual": {
+      "backend_cpu": 0.8191916624586727,
+      "backend_memory": "266M",
+      "db_cpu": 0.780969161769552,
+      "db_memory": "559M",
+      "nginx_cpu": 0.36360981991261176,
+      "nginx_memory": "173M",
+      "frontend_cpu": 0.4791489565439788,
+      "frontend_memory": "96M"
+    },
+    "best_metrics": {
+      "rps": 9.770338871492132,
+      "total_requests": 88,
+      "total_failures": 1,
+      "failure_rate": 1.1363636363636365,
+      "avg_response_time": 18.1672738065324,
+      "median_response_time": 19.0,
+      "p95_response_time": 25.0,
+      "p99_response_time": 32.0,
+      "min_response_time": 3.237336000893265,
+      "max_response_time": 31.967652001185343,
+      "valid": false
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "generation": 0,
+    "best_fitness": 0.0,
+    "avg_fitness": 0.0,
+    "best_individual": {
+      "shared_buffers": "171MB",
+      "work_mem": "4MB",
+      "max_connections": 177,
+      "effective_cache_size": "435MB",
+      "maintenance_work_mem": "95MB"
+    },
+    "best_metrics": {
+      "error": "[Errno 13] Permission denied: 'postgresql.conf'"
+    }
+  },
+  {
+    "generation": 1,
+    "best_fitness": 0.0,
+    "avg_fitness": 0.0,
+    "best_individual": {
+      "shared_buffers": "171MB",
+      "work_mem": "4MB",
+      "max_connections": 177,
+      "effective_cache_size": "435MB",
+      "maintenance_work_mem": "95MB"
+    },
+    "best_metrics": {
+      "error": "[Errno 13] Permission denied: 'postgresql.conf'"
+    }
+  }
+]

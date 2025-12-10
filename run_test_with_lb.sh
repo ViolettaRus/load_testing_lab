@@ -27,15 +27,15 @@ echo "Целевой URL: $TARGET_URL"
 echo "Конфигурация: 2 экземпляра backend, балансировщик включен"
 echo "Сценарии: ReaderUser и AuthorUser"
 echo ""
-echo "⚠️  ВАЖНО: Определяйте предел производительности по RPS (Requests per Second)"
+echo "ВАЖНО: Определяйте предел производительности по RPS (Requests per Second)"
 echo "   - Постепенно увеличивайте нагрузку"
 echo "   - Фиксируйте максимальный RPS при стабильной работе"
 echo "   - Отмечайте момент, когда RPS перестает расти"
 echo ""
 
 # Активация виртуального окружения
-if [ -d ".venv" ]; then
-    source .venv/bin/activate
+if [ -d "venv" ]; then
+    source venv/bin/activate
 fi
 
 # Запуск Locust

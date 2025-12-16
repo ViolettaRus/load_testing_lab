@@ -1,9 +1,3 @@
-#!/usr/bin/env python3
-"""
-Главный скрипт для автоматизированного поиска оптимальных конфигураций системы.
-Оркестрирует весь процесс оптимизации: управление конфигурациями, тестирование,
-оптимизацию и генерацию отчетов.
-"""
 import argparse
 import sys
 import time
@@ -70,7 +64,7 @@ def fitness_function_wrapper(config: dict,
             except Exception as e:
                 last_error = str(e)
                 print(f"      Попытка {attempt + 1}/10: ошибка подключения - {e}")
-            if attempt < 9:  # Не ждем после последней попытки
+            if attempt < 9: 
                 time.sleep(3)
         
         if not api_ready:
@@ -83,7 +77,7 @@ def fitness_function_wrapper(config: dict,
         test_result = test_manager.run_load_test(
             target_url=target_url,
             users=test_users,
-            spawn_rate=20,
+            spawn_rate=100,
             run_time=test_duration
         )
         print(f"    Время завершения теста: {time.strftime('%Y-%m-%d %H:%M:%S')}")
@@ -118,7 +112,9 @@ def fitness_function_wrapper(config: dict,
                 duration_seconds
             )
 
-        fitness = metrics['rps']
+        failure_rate = metrics['total_failures']/metrics['total_requests']
+        success_ratio = max(0.0, 1.0 - failure_rate)
+        fitness = metrics['rps'] * success_ratio
         
         print(f"    ✓ Результат теста: RPS={fitness:.2f}, запросов={metrics['total_requests']}, ошибок={metrics['total_failures']}")
         
@@ -201,7 +197,6 @@ def main():
 
     initial_config = config_manager.get_current_config()
     
-    # Используем значение по умолчанию или можно добавить параметр командной строки
     fixed_replicas = 2
     initial_fitness, initial_metrics = fitness_function_wrapper(
         initial_config, config_manager, test_manager, metrics_collector,
@@ -240,7 +235,6 @@ def main():
         initial_config=initial_config
     )
     
-    # Запуск оптимизации
     best_individual = optimizer.run(
         max_generations=args.generations,
         convergence_threshold=0.01

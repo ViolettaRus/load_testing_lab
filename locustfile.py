@@ -75,7 +75,7 @@ class ReaderUser(HttpUser):
 
 
 class AuthorUser(HttpUser):
-    wait_time = between(2, 5)  # Пауза между задачами 2-5 секунд (операции записи требуют больше времени)
+    wait_time = between(2, 5)
     
     def on_start(self):
         """Инициализация: получаем список постов для последующих операций"""

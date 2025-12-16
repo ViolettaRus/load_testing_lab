@@ -742,5 +742,2021 @@
       "max_response_time": 4293.663269025274,
       "valid": false
     }
+  },
+  {
+    "timestamp": 1765367891.9779248,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 64.86664556701335,
+    "metrics": {
+      "rps": 89.91075142321021,
+      "total_requests": 2610,
+      "total_failures": 727,
+      "failure_rate": 27.8544061302682,
+      "avg_response_time": 749.6085824418797,
+      "median_response_time": 650.0,
+      "p95_response_time": 1900.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.8495680124033242,
+      "max_response_time": 5434.050089999801,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765367965.5112662,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 66.24059401761603,
+    "metrics": {
+      "rps": 83.93003947885342,
+      "total_requests": 2434,
+      "total_failures": 513,
+      "failure_rate": 21.07641741988496,
+      "avg_response_time": 968.8095111118439,
+      "median_response_time": 920.0,
+      "p95_response_time": 2500.0,
+      "p99_response_time": 4400.0,
+      "min_response_time": 1.880298019386828,
+      "max_response_time": 6617.552053998224,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368038.9988341,
+    "config": {
+      "shared_buffers": "423MB",
+      "work_mem": "46MB",
+      "max_connections": 188,
+      "effective_cache_size": "621MB",
+      "maintenance_work_mem": "47MB"
+    },
+    "fitness": 68.5056125538276,
+    "metrics": {
+      "rps": 70.01878873473544,
+      "total_requests": 2036,
+      "total_failures": 44,
+      "failure_rate": 2.161100196463654,
+      "avg_response_time": 1642.4419501796128,
+      "median_response_time": 1800.0,
+      "p95_response_time": 3300.0,
+      "p99_response_time": 3800.0,
+      "min_response_time": 2.0477109937928617,
+      "max_response_time": 4204.244409978855,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368114.5722554,
+    "config": {
+      "shared_buffers": "478MB",
+      "work_mem": "50MB",
+      "max_connections": 163,
+      "effective_cache_size": "610MB",
+      "maintenance_work_mem": "34MB"
+    },
+    "fitness": 68.08468475567976,
+    "metrics": {
+      "rps": 69.66485402851592,
+      "total_requests": 2028,
+      "total_failures": 46,
+      "failure_rate": 2.2682445759368837,
+      "avg_response_time": 1618.7810441590914,
+      "median_response_time": 1700.0,
+      "p95_response_time": 3700.0,
+      "p99_response_time": 4400.0,
+      "min_response_time": 1.6409490199293941,
+      "max_response_time": 5963.406463997671,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368188.6099894,
+    "config": {
+      "shared_buffers": "356MB",
+      "work_mem": "24MB",
+      "max_connections": 111,
+      "effective_cache_size": "492MB",
+      "maintenance_work_mem": "44MB"
+    },
+    "fitness": 69.0469417836634,
+    "metrics": {
+      "rps": 70.45676479817047,
+      "total_requests": 2049,
+      "total_failures": 41,
+      "failure_rate": 2.0009760858955588,
+      "avg_response_time": 1596.1375396720057,
+      "median_response_time": 1800.0,
+      "p95_response_time": 3200.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 2.073971991194412,
+      "max_response_time": 4889.919422013918,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368262.3919327,
+    "config": {
+      "shared_buffers": "423MB",
+      "work_mem": "32MB",
+      "max_connections": 163,
+      "effective_cache_size": "492MB",
+      "maintenance_work_mem": "44MB"
+    },
+    "fitness": 68.74142141796595,
+    "metrics": {
+      "rps": 70.25752294297372,
+      "total_requests": 2039,
+      "total_failures": 44,
+      "failure_rate": 2.157920549288867,
+      "avg_response_time": 1493.7431976699186,
+      "median_response_time": 1500.0,
+      "p95_response_time": 3100.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 2.0343709911685437,
+      "max_response_time": 4093.02400200977,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368337.1832795,
+    "config": {
+      "shared_buffers": "356MB",
+      "work_mem": "24MB",
+      "max_connections": 111,
+      "effective_cache_size": "621MB",
+      "maintenance_work_mem": "34MB"
+    },
+    "fitness": 71.42009798753575,
+    "metrics": {
+      "rps": 72.62245653951447,
+      "total_requests": 2114,
+      "total_failures": 35,
+      "failure_rate": 1.6556291390728477,
+      "avg_response_time": 1500.356031629075,
+      "median_response_time": 1700.0,
+      "p95_response_time": 3100.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 2.062168001430109,
+      "max_response_time": 3809.551011014264,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368411.7525382,
+    "config": {
+      "shared_buffers": "356MB",
+      "work_mem": "31MB",
+      "max_connections": 111,
+      "effective_cache_size": "621MB",
+      "maintenance_work_mem": "34MB"
+    },
+    "fitness": 68.31481781189613,
+    "metrics": {
+      "rps": 69.93071939073816,
+      "total_requests": 2034,
+      "total_failures": 47,
+      "failure_rate": 2.3107177974434614,
+      "avg_response_time": 1581.8773495595347,
+      "median_response_time": 1800.0,
+      "p95_response_time": 3200.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.9967959960922599,
+      "max_response_time": 3917.528633028269,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368584.6629367,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 64.9030285116335,
+    "metrics": {
+      "rps": 87.51085951250954,
+      "total_requests": 2547,
+      "total_failures": 658,
+      "failure_rate": 25.834314880251274,
+      "avg_response_time": 829.3884922871077,
+      "median_response_time": 710.0,
+      "p95_response_time": 2300.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 2.107147010974586,
+      "max_response_time": 6847.515483997995,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368658.2767773,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 67.78924170137549,
+    "metrics": {
+      "rps": 83.23968308407478,
+      "total_requests": 2419,
+      "total_failures": 449,
+      "failure_rate": 18.561389003720546,
+      "avg_response_time": 1014.5089874710984,
+      "median_response_time": 960.0,
+      "p95_response_time": 2700.0,
+      "p99_response_time": 4800.0,
+      "min_response_time": 2.199339010985568,
+      "max_response_time": 6658.942114008823,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368733.0072887,
+    "config": {
+      "shared_buffers": "381MB",
+      "work_mem": "33MB",
+      "max_connections": 103,
+      "effective_cache_size": "863MB",
+      "maintenance_work_mem": "105MB"
+    },
+    "fitness": 71.81316642484907,
+    "metrics": {
+      "rps": 73.56470706935758,
+      "total_requests": 2142,
+      "total_failures": 51,
+      "failure_rate": 2.380952380952381,
+      "avg_response_time": 1436.6285345840686,
+      "median_response_time": 1800.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 2.059513994026929,
+      "max_response_time": 3691.0229189961683,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368807.4789724,
+    "config": {
+      "shared_buffers": "497MB",
+      "work_mem": "7MB",
+      "max_connections": 167,
+      "effective_cache_size": "715MB",
+      "maintenance_work_mem": "56MB"
+    },
+    "fitness": 70.1859596662727,
+    "metrics": {
+      "rps": 71.528408134632,
+      "total_requests": 2078,
+      "total_failures": 39,
+      "failure_rate": 1.8768046198267565,
+      "avg_response_time": 1572.7999480683904,
+      "median_response_time": 1900.0,
+      "p95_response_time": 3100.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.736142992740497,
+      "max_response_time": 4261.972829990555,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368882.374526,
+    "config": {
+      "shared_buffers": "202MB",
+      "work_mem": "27MB",
+      "max_connections": 171,
+      "effective_cache_size": "751MB",
+      "maintenance_work_mem": "33MB"
+    },
+    "fitness": 70.26000076908848,
+    "metrics": {
+      "rps": 72.28211786439395,
+      "total_requests": 2109,
+      "total_failures": 59,
+      "failure_rate": 2.797534376481745,
+      "avg_response_time": 1465.7306970054387,
+      "median_response_time": 1800.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.846144994487986,
+      "max_response_time": 3882.375807996141,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765368956.7131498,
+    "config": {
+      "shared_buffers": "381MB",
+      "work_mem": "33MB",
+      "max_connections": 151,
+      "effective_cache_size": "863MB",
+      "maintenance_work_mem": "105MB"
+    },
+    "fitness": 68.62142016377958,
+    "metrics": {
+      "rps": 70.10047834274826,
+      "total_requests": 2038,
+      "total_failures": 43,
+      "failure_rate": 2.1099116781158,
+      "avg_response_time": 1623.6659066554926,
+      "median_response_time": 2000.0,
+      "p95_response_time": 3200.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 1.7020609811879694,
+      "max_response_time": 4604.128707986092,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765369031.4157555,
+    "config": {
+      "shared_buffers": "413MB",
+      "work_mem": "33MB",
+      "max_connections": 103,
+      "effective_cache_size": "863MB",
+      "maintenance_work_mem": "101MB"
+    },
+    "fitness": 70.05180846085378,
+    "metrics": {
+      "rps": 73.69890654378625,
+      "total_requests": 2142,
+      "total_failures": 106,
+      "failure_rate": 4.9486461251167135,
+      "avg_response_time": 1468.3010275426611,
+      "median_response_time": 1500.0,
+      "p95_response_time": 3100.0,
+      "p99_response_time": 4400.0,
+      "min_response_time": 1.887144026113674,
+      "max_response_time": 5280.594224983361,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765369104.9457662,
+    "config": {
+      "shared_buffers": "174MB",
+      "work_mem": "33MB",
+      "max_connections": 103,
+      "effective_cache_size": "863MB",
+      "maintenance_work_mem": "105MB"
+    },
+    "fitness": 71.02942301032981,
+    "metrics": {
+      "rps": 74.36429911488062,
+      "total_requests": 2163,
+      "total_failures": 97,
+      "failure_rate": 4.484512251502543,
+      "avg_response_time": 1367.7981050896,
+      "median_response_time": 1400.0,
+      "p95_response_time": 3000.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.9772419764194638,
+      "max_response_time": 4500.513498001965,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765369178.858271,
+    "config": {
+      "shared_buffers": "381MB",
+      "work_mem": "33MB",
+      "max_connections": 151,
+      "effective_cache_size": "863MB",
+      "maintenance_work_mem": "105MB"
+    },
+    "fitness": 71.47795110638388,
+    "metrics": {
+      "rps": 73.02957088438063,
+      "total_requests": 2118,
+      "total_failures": 45,
+      "failure_rate": 2.1246458923512748,
+      "avg_response_time": 1510.777050604262,
+      "median_response_time": 1700.0,
+      "p95_response_time": 3200.0,
+      "p99_response_time": 3800.0,
+      "min_response_time": 1.8450999923516065,
+      "max_response_time": 4419.735375005985,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828513.165341,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 50.37614978075256,
+    "metrics": {
+      "rps": 81.18071743054243,
+      "total_requests": 2356,
+      "total_failures": 894,
+      "failure_rate": 37.94567062818336,
+      "avg_response_time": 1015.468497945802,
+      "median_response_time": 1000.0,
+      "p95_response_time": 2400.0,
+      "p99_response_time": 3200.0,
+      "min_response_time": 2.51481599843828,
+      "max_response_time": 4029.7198020052747,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828588.000479,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "512MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 51.4112259327678,
+    "metrics": {
+      "rps": 77.32330968603029,
+      "total_requests": 2247,
+      "total_failures": 753,
+      "failure_rate": 33.511348464619495,
+      "avg_response_time": 1117.6976860299033,
+      "median_response_time": 1100.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3700.0,
+      "min_response_time": 2.3128309985622764,
+      "max_response_time": 5160.771087001194,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828662.7894044,
+    "config": {
+      "shared_buffers": "285MB",
+      "work_mem": "47MB",
+      "max_connections": 105,
+      "effective_cache_size": "288MB",
+      "maintenance_work_mem": "95MB"
+    },
+    "fitness": 48.771465936865994,
+    "metrics": {
+      "rps": 52.84726833102335,
+      "total_requests": 1530,
+      "total_failures": 118,
+      "failure_rate": 7.712418300653595,
+      "avg_response_time": 2604.6945699438165,
+      "median_response_time": 2000.0,
+      "p95_response_time": 6400.0,
+      "p99_response_time": 8800.0,
+      "min_response_time": 2.231045000371523,
+      "max_response_time": 10340.939991998312,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828736.924033,
+    "config": {
+      "shared_buffers": "198MB",
+      "work_mem": "61MB",
+      "max_connections": 200,
+      "effective_cache_size": "690MB",
+      "maintenance_work_mem": "93MB"
+    },
+    "fitness": 53.36511667464998,
+    "metrics": {
+      "rps": 54.74050627966673,
+      "total_requests": 1592,
+      "total_failures": 40,
+      "failure_rate": 2.512562814070352,
+      "avg_response_time": 2557.5812017657604,
+      "median_response_time": 2200.0,
+      "p95_response_time": 6300.0,
+      "p99_response_time": 7600.0,
+      "min_response_time": 2.358712001296226,
+      "max_response_time": 9437.220533000072,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828812.9066799,
+    "config": {
+      "shared_buffers": "406MB",
+      "work_mem": "51MB",
+      "max_connections": 67,
+      "effective_cache_size": "926MB",
+      "maintenance_work_mem": "33MB"
+    },
+    "fitness": 44.008105714247215,
+    "metrics": {
+      "rps": 50.0045116612159,
+      "total_requests": 1451,
+      "total_failures": 174,
+      "failure_rate": 11.991729841488628,
+      "avg_response_time": 2616.1501361143683,
+      "median_response_time": 2600.0,
+      "p95_response_time": 5100.0,
+      "p99_response_time": 6100.0,
+      "min_response_time": 2.7277589979348704,
+      "max_response_time": 6622.230109998782,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828887.0459077,
+    "config": {
+      "shared_buffers": "504MB",
+      "work_mem": "41MB",
+      "max_connections": 67,
+      "effective_cache_size": "579MB",
+      "maintenance_work_mem": "61MB"
+    },
+    "fitness": 50.96788221167862,
+    "metrics": {
+      "rps": 54.96806782504447,
+      "total_requests": 1594,
+      "total_failures": 116,
+      "failure_rate": 7.277289836888332,
+      "avg_response_time": 2361.7151266110427,
+      "median_response_time": 2700.0,
+      "p95_response_time": 4200.0,
+      "p99_response_time": 4700.0,
+      "min_response_time": 2.394610994087998,
+      "max_response_time": 5532.912269001827,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765828961.1575449,
+    "config": {
+      "shared_buffers": "240MB",
+      "work_mem": "34MB",
+      "max_connections": 88,
+      "effective_cache_size": "962MB",
+      "maintenance_work_mem": "98MB"
+    },
+    "fitness": 70.02292538786179,
+    "metrics": {
+      "rps": 74.534978130513,
+      "total_requests": 2164,
+      "total_failures": 131,
+      "failure_rate": 6.053604436229206,
+      "avg_response_time": 1406.9463054537878,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.7482289986219257,
+      "max_response_time": 4197.620402999746,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829034.085306,
+    "config": {
+      "shared_buffers": "304MB",
+      "work_mem": "7MB",
+      "max_connections": 52,
+      "effective_cache_size": "335MB",
+      "maintenance_work_mem": "82MB"
+    },
+    "fitness": 73.6572293461037,
+    "metrics": {
+      "rps": 83.84057352473364,
+      "total_requests": 2437,
+      "total_failures": 296,
+      "failure_rate": 12.14608124743537,
+      "avg_response_time": 1055.7699556866,
+      "median_response_time": 1200.0,
+      "p95_response_time": 2200.0,
+      "p99_response_time": 2700.0,
+      "min_response_time": 1.5512729951296933,
+      "max_response_time": 3192.054844002996,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829221.2596412,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "256MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 71.78195723352206,
+    "metrics": {
+      "rps": 100.13686267955379,
+      "total_requests": 2910,
+      "total_failures": 824,
+      "failure_rate": 28.31615120274914,
+      "avg_response_time": 494.629746935772,
+      "median_response_time": 460.0,
+      "p95_response_time": 1200.0,
+      "p99_response_time": 1500.0,
+      "min_response_time": 1.540523000585381,
+      "max_response_time": 2513.1488159968285,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829294.2290807,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "256MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 68.91360202055095,
+    "metrics": {
+      "rps": 99.10628793574244,
+      "total_requests": 2882,
+      "total_failures": 878,
+      "failure_rate": 30.46495489243581,
+      "avg_response_time": 485.576790410393,
+      "median_response_time": 460.0,
+      "p95_response_time": 1100.0,
+      "p99_response_time": 1400.0,
+      "min_response_time": 1.589901999977883,
+      "max_response_time": 2193.322471997817,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829367.371034,
+    "config": {
+      "shared_buffers": "247MB",
+      "work_mem": "9MB",
+      "max_connections": 88,
+      "effective_cache_size": "297MB",
+      "maintenance_work_mem": "83MB"
+    },
+    "fitness": 73.78694422901182,
+    "metrics": {
+      "rps": 78.26096603394258,
+      "total_requests": 2274,
+      "total_failures": 130,
+      "failure_rate": 5.716798592788039,
+      "avg_response_time": 1234.2842580022627,
+      "median_response_time": 1100.0,
+      "p95_response_time": 3100.0,
+      "p99_response_time": 3900.0,
+      "min_response_time": 1.8381929985480383,
+      "max_response_time": 4724.009095996735,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829441.6334324,
+    "config": {
+      "shared_buffers": "217MB",
+      "work_mem": "5MB",
+      "max_connections": 165,
+      "effective_cache_size": "456MB",
+      "maintenance_work_mem": "102MB"
+    },
+    "fitness": 73.28978088573425,
+    "metrics": {
+      "rps": 75.04378315001038,
+      "total_requests": 2182,
+      "total_failures": 51,
+      "failure_rate": 2.3373052245646195,
+      "avg_response_time": 1391.2723807841476,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.7328000030829571,
+      "max_response_time": 4213.106174000131,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829515.9952266,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 75.97013007339905,
+    "metrics": {
+      "rps": 77.62165464021207,
+      "total_requests": 2256,
+      "total_failures": 48,
+      "failure_rate": 2.127659574468085,
+      "avg_response_time": 1318.3137959756307,
+      "median_response_time": 1300.0,
+      "p95_response_time": 3000.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 1.6830300010042265,
+      "max_response_time": 4777.197708004678,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829589.1804614,
+    "config": {
+      "shared_buffers": "397MB",
+      "work_mem": "30MB",
+      "max_connections": 167,
+      "effective_cache_size": "356MB",
+      "maintenance_work_mem": "74MB"
+    },
+    "fitness": 74.1767137133532,
+    "metrics": {
+      "rps": 75.65955829246718,
+      "total_requests": 2194,
+      "total_failures": 43,
+      "failure_rate": 1.959890610756609,
+      "avg_response_time": 1404.978041578368,
+      "median_response_time": 1600.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.6342419985448942,
+      "max_response_time": 3935.3196500014747,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829662.6446033,
+    "config": {
+      "shared_buffers": "268MB",
+      "work_mem": "61MB",
+      "max_connections": 95,
+      "effective_cache_size": "265MB",
+      "maintenance_work_mem": "70MB"
+    },
+    "fitness": 74.80620722052686,
+    "metrics": {
+      "rps": 78.52414112748356,
+      "total_requests": 2281,
+      "total_failures": 108,
+      "failure_rate": 4.734765453748356,
+      "avg_response_time": 1243.20892593553,
+      "median_response_time": 800.0,
+      "p95_response_time": 3600.0,
+      "p99_response_time": 4300.0,
+      "min_response_time": 1.672934005910065,
+      "max_response_time": 5598.259443999268,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829737.0329144,
+    "config": {
+      "shared_buffers": "264MB",
+      "work_mem": "8MB",
+      "max_connections": 144,
+      "effective_cache_size": "278MB",
+      "maintenance_work_mem": "119MB"
+    },
+    "fitness": 74.52196480371659,
+    "metrics": {
+      "rps": 75.93454018834551,
+      "total_requests": 2204,
+      "total_failures": 41,
+      "failure_rate": 1.8602540834845736,
+      "avg_response_time": 1358.6901192654984,
+      "median_response_time": 1300.0,
+      "p95_response_time": 3200.0,
+      "p99_response_time": 4100.0,
+      "min_response_time": 1.685025003098417,
+      "max_response_time": 5306.203409003501,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829810.408763,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 77.51593089696912,
+    "metrics": {
+      "rps": 78.96096822394325,
+      "total_requests": 2295,
+      "total_failures": 42,
+      "failure_rate": 1.8300653594771243,
+      "avg_response_time": 1285.152326155527,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.6759450008976273,
+      "max_response_time": 3836.869808998017,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829883.5168085,
+    "config": {
+      "shared_buffers": "377MB",
+      "work_mem": "27MB",
+      "max_connections": 199,
+      "effective_cache_size": "413MB",
+      "maintenance_work_mem": "52MB"
+    },
+    "fitness": 74.71192971950146,
+    "metrics": {
+      "rps": 76.25982881589997,
+      "total_requests": 2217,
+      "total_failures": 45,
+      "failure_rate": 2.029769959404601,
+      "avg_response_time": 1328.2064150892934,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.5806099982000887,
+      "max_response_time": 4769.399824996071,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765829956.68917,
+    "config": {
+      "shared_buffers": "168MB",
+      "work_mem": "51MB",
+      "max_connections": 159,
+      "effective_cache_size": "913MB",
+      "maintenance_work_mem": "37MB"
+    },
+    "fitness": 74.44070351320904,
+    "metrics": {
+      "rps": 76.19589347121813,
+      "total_requests": 2214,
+      "total_failures": 51,
+      "failure_rate": 2.303523035230352,
+      "avg_response_time": 1384.2786625813312,
+      "median_response_time": 1500.0,
+      "p95_response_time": 3000.0,
+      "p99_response_time": 3700.0,
+      "min_response_time": 1.8220560014015064,
+      "max_response_time": 5420.431564001774,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765830031.6384678,
+    "config": {
+      "shared_buffers": "259MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 72.74332023319563,
+    "metrics": {
+      "rps": 74.05276891574486,
+      "total_requests": 2149,
+      "total_failures": 38,
+      "failure_rate": 1.7682643089809214,
+      "avg_response_time": 1431.926216275029,
+      "median_response_time": 1000.0,
+      "p95_response_time": 4000.0,
+      "p99_response_time": 4700.0,
+      "min_response_time": 1.62223100051051,
+      "max_response_time": 6676.065850995656,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832101.9221292,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "913MB",
+      "maintenance_work_mem": "37MB"
+    },
+    "fitness": 75.05213300519571,
+    "metrics": {
+      "rps": 77.01270659882366,
+      "total_requests": 2239,
+      "total_failures": 57,
+      "failure_rate": 2.5457793657882983,
+      "avg_response_time": 1336.8758632974145,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3600.0,
+      "min_response_time": 1.7461320021538995,
+      "max_response_time": 4063.9075210056035,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832181.9039807,
+    "config": {
+      "shared_buffers": "168MB",
+      "work_mem": "51MB",
+      "max_connections": 159,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 74.44839035128037,
+    "metrics": {
+      "rps": 75.72130645248063,
+      "total_requests": 2201,
+      "total_failures": 37,
+      "failure_rate": 1.6810540663334848,
+      "avg_response_time": 1360.6449792476271,
+      "median_response_time": 1600.0,
+      "p95_response_time": 2700.0,
+      "p99_response_time": 3100.0,
+      "min_response_time": 1.7015309931593947,
+      "max_response_time": 3895.426982999197,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832254.9740772,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 75.43794739851818,
+    "metrics": {
+      "rps": 76.7801371560648,
+      "total_requests": 2231,
+      "total_failures": 39,
+      "failure_rate": 1.7480950246526221,
+      "avg_response_time": 1316.2946269923048,
+      "median_response_time": 1500.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.7113499998231418,
+      "max_response_time": 4285.138844999892,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832329.1274157,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "101MB"
+    },
+    "fitness": 75.85035566174687,
+    "metrics": {
+      "rps": 77.2269501383666,
+      "total_requests": 2244,
+      "total_failures": 40,
+      "failure_rate": 1.7825311942959003,
+      "avg_response_time": 1309.3155343698888,
+      "median_response_time": 1500.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3100.0,
+      "min_response_time": 1.8310619998374023,
+      "max_response_time": 4123.761382994417,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832402.5758114,
+    "config": {
+      "shared_buffers": "472MB",
+      "work_mem": "23MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 74.83151248765618,
+    "metrics": {
+      "rps": 77.45113245498086,
+      "total_requests": 2247,
+      "total_failures": 76,
+      "failure_rate": 3.382287494437027,
+      "avg_response_time": 1319.712549668494,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.6731450014049187,
+      "max_response_time": 4012.56679600192,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832477.9563758,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "9MB",
+      "max_connections": 93,
+      "effective_cache_size": "851MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 75.4330725972634,
+    "metrics": {
+      "rps": 78.35816893429232,
+      "total_requests": 2277,
+      "total_failures": 85,
+      "failure_rate": 3.7329819938515594,
+      "avg_response_time": 1318.5966265326615,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2700.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.5548310038866475,
+      "max_response_time": 3905.1067069958663,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832551.8364236,
+    "config": {
+      "shared_buffers": "195MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 73.62100507770799,
+    "metrics": {
+      "rps": 75.30908614874575,
+      "total_requests": 2186,
+      "total_failures": 49,
+      "failure_rate": 2.241537053979872,
+      "avg_response_time": 1387.8445323197643,
+      "median_response_time": 1500.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.8321699972148053,
+      "max_response_time": 3744.2731670016656,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832624.981016,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "9MB",
+      "max_connections": 51,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "114MB"
+    },
+    "fitness": 75.15405960423354,
+    "metrics": {
+      "rps": 86.96250781506822,
+      "total_requests": 2526,
+      "total_failures": 343,
+      "failure_rate": 13.578780680918449,
+      "avg_response_time": 926.8573848776421,
+      "median_response_time": 850.0,
+      "p95_response_time": 2100.0,
+      "p99_response_time": 2400.0,
+      "min_response_time": 1.702473993645981,
+      "max_response_time": 2883.374703997106,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832698.37299,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 93,
+      "effective_cache_size": "851MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 75.71602755478324,
+    "metrics": {
+      "rps": 78.12956213075537,
+      "total_requests": 2266,
+      "total_failures": 70,
+      "failure_rate": 3.089143865842895,
+      "avg_response_time": 1238.475063102393,
+      "median_response_time": 1000.0,
+      "p95_response_time": 3000.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.8325959972571582,
+      "max_response_time": 4054.711632001272,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832772.90459,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "20MB",
+      "max_connections": 127,
+      "effective_cache_size": "922MB",
+      "maintenance_work_mem": "87MB"
+    },
+    "fitness": 75.24416577615011,
+    "metrics": {
+      "rps": 76.382660719118,
+      "total_requests": 2214,
+      "total_failures": 33,
+      "failure_rate": 1.4905149051490514,
+      "avg_response_time": 1329.4464222750582,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.7138510011136532,
+      "max_response_time": 4442.779844001052,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832846.470548,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 93,
+      "effective_cache_size": "851MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 73.92534041642817,
+    "metrics": {
+      "rps": 76.98692966587541,
+      "total_requests": 2238,
+      "total_failures": 89,
+      "failure_rate": 3.9767649687220734,
+      "avg_response_time": 1355.4957194262322,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3400.0,
+      "min_response_time": 1.527093001641333,
+      "max_response_time": 4145.869496998785,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832919.824976,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 93,
+      "effective_cache_size": "739MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 75.85572909205577,
+    "metrics": {
+      "rps": 80.61395209873926,
+      "total_requests": 2338,
+      "total_failures": 138,
+      "failure_rate": 5.9024807527801535,
+      "avg_response_time": 1233.0919543839711,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2600.0,
+      "p99_response_time": 3000.0,
+      "min_response_time": 1.8647879987838678,
+      "max_response_time": 3777.055325001129,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765832993.3448958,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 140,
+      "effective_cache_size": "913MB",
+      "maintenance_work_mem": "37MB"
+    },
+    "fitness": 74.63357183984942,
+    "metrics": {
+      "rps": 76.39006107096725,
+      "total_requests": 2218,
+      "total_failures": 51,
+      "failure_rate": 2.299368800721371,
+      "avg_response_time": 1373.540299555928,
+      "median_response_time": 1500.0,
+      "p95_response_time": 3000.0,
+      "p99_response_time": 3700.0,
+      "min_response_time": 1.7864959954749793,
+      "max_response_time": 4435.2861890001805,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833068.7092588,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 73.76690838779223,
+    "metrics": {
+      "rps": 77.21074164585909,
+      "total_requests": 2242,
+      "total_failures": 100,
+      "failure_rate": 4.460303300624442,
+      "avg_response_time": 1277.6260133666306,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2600.0,
+      "p99_response_time": 3200.0,
+      "min_response_time": 1.6920009948080406,
+      "max_response_time": 4100.984122000227,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833142.0151305,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "7MB",
+      "max_connections": 93,
+      "effective_cache_size": "851MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 75.70816904053262,
+    "metrics": {
+      "rps": 77.63791754588985,
+      "total_requests": 2253,
+      "total_failures": 56,
+      "failure_rate": 2.4855747891699953,
+      "avg_response_time": 1309.869247317826,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2600.0,
+      "p99_response_time": 3000.0,
+      "min_response_time": 1.674129998718854,
+      "max_response_time": 3528.5419740030193,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833216.266701,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 140,
+      "effective_cache_size": "872MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 72.61384957157794,
+    "metrics": {
+      "rps": 74.33864409821875,
+      "total_requests": 2155,
+      "total_failures": 50,
+      "failure_rate": 2.320185614849188,
+      "avg_response_time": 1470.0210343015278,
+      "median_response_time": 1400.0,
+      "p95_response_time": 3300.0,
+      "p99_response_time": 3800.0,
+      "min_response_time": 1.6982939996523783,
+      "max_response_time": 4874.435812998854,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833289.794338,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "58MB",
+      "max_connections": 93,
+      "effective_cache_size": "739MB",
+      "maintenance_work_mem": "116MB"
+    },
+    "fitness": 71.88480413900838,
+    "metrics": {
+      "rps": 77.08586088313405,
+      "total_requests": 2238,
+      "total_failures": 151,
+      "failure_rate": 6.747095621090258,
+      "avg_response_time": 1218.2200603490603,
+      "median_response_time": 970.0,
+      "p95_response_time": 3300.0,
+      "p99_response_time": 3900.0,
+      "min_response_time": 1.5318540026783012,
+      "max_response_time": 4792.676298995502,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833364.1389399,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "8MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 74.2074866378969,
+    "metrics": {
+      "rps": 78.81964026010387,
+      "total_requests": 2290,
+      "total_failures": 134,
+      "failure_rate": 5.851528384279476,
+      "avg_response_time": 1268.5383607236479,
+      "median_response_time": 1100.0,
+      "p95_response_time": 2900.0,
+      "p99_response_time": 3500.0,
+      "min_response_time": 1.4713010023115203,
+      "max_response_time": 4635.148557004868,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833437.657206,
+    "config": {
+      "shared_buffers": "392MB",
+      "work_mem": "26MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "122MB"
+    },
+    "fitness": 73.09875110232736,
+    "metrics": {
+      "rps": 78.87785236594664,
+      "total_requests": 2293,
+      "total_failures": 168,
+      "failure_rate": 7.326646314871348,
+      "avg_response_time": 1265.8924184802204,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3800.0,
+      "min_response_time": 1.7047129949787632,
+      "max_response_time": 5519.408029002079,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833511.5121448,
+    "config": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "529MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 74.54926197082742,
+    "metrics": {
+      "rps": 78.47290733771307,
+      "total_requests": 2280,
+      "total_failures": 114,
+      "failure_rate": 5.0,
+      "avg_response_time": 1268.1002135811295,
+      "median_response_time": 1400.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3200.0,
+      "min_response_time": 1.6780340010882355,
+      "max_response_time": 3838.712769000267,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765833585.9038172,
+    "config": {
+      "shared_buffers": "167MB",
+      "work_mem": "7MB",
+      "max_connections": 184,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "fitness": 72.34869402561706,
+    "metrics": {
+      "rps": 73.7605438376353,
+      "total_requests": 2142,
+      "total_failures": 41,
+      "failure_rate": 1.9140989729225024,
+      "avg_response_time": 1440.7606536199908,
+      "median_response_time": 1300.0,
+      "p95_response_time": 3300.0,
+      "p99_response_time": 4000.0,
+      "min_response_time": 1.7384469974786043,
+      "max_response_time": 4404.89081099804,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834004.65497,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "256MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 68.33127901227232,
+    "metrics": {
+      "rps": 203.85899445634135,
+      "total_requests": 5928,
+      "total_failures": 3941,
+      "failure_rate": 66.48110661268556,
+      "avg_response_time": 1251.7867683145798,
+      "median_response_time": 73.0,
+      "p95_response_time": 5300.0,
+      "p99_response_time": 9900.0,
+      "min_response_time": 0.6493950058938935,
+      "max_response_time": 21073.318569004186,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834078.1295698,
+    "config": {
+      "shared_buffers": "256MB",
+      "work_mem": "32MB",
+      "max_connections": 20,
+      "effective_cache_size": "256MB",
+      "maintenance_work_mem": "64MB"
+    },
+    "fitness": 71.3804624111224,
+    "metrics": {
+      "rps": 203.89012082444452,
+      "total_requests": 5927,
+      "total_failures": 3852,
+      "failure_rate": 64.99072043192172,
+      "avg_response_time": 1331.8837692466416,
+      "median_response_time": 40.0,
+      "p95_response_time": 5500.0,
+      "p99_response_time": 13000.0,
+      "min_response_time": 0.6420610006898642,
+      "max_response_time": 22289.422731999366,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834152.0306168,
+    "config": {
+      "shared_buffers": "362MB",
+      "work_mem": "28MB",
+      "max_connections": 190,
+      "effective_cache_size": "474MB",
+      "maintenance_work_mem": "73MB"
+    },
+    "fitness": 73.1864812593828,
+    "metrics": {
+      "rps": 201.3316077502006,
+      "total_requests": 5854,
+      "total_failures": 3726,
+      "failure_rate": 63.648787154082676,
+      "avg_response_time": 2144.468604966824,
+      "median_response_time": 55.0,
+      "p95_response_time": 8300.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.6544229981955141,
+      "max_response_time": 15616.014186998655,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834225.9288962,
+    "config": {
+      "shared_buffers": "439MB",
+      "work_mem": "16MB",
+      "max_connections": 78,
+      "effective_cache_size": "436MB",
+      "maintenance_work_mem": "126MB"
+    },
+    "fitness": 71.29885627378995,
+    "metrics": {
+      "rps": 199.05981260254654,
+      "total_requests": 5796,
+      "total_failures": 3720,
+      "failure_rate": 64.18219461697723,
+      "avg_response_time": 2137.6289666774032,
+      "median_response_time": 98.0,
+      "p95_response_time": 7000.0,
+      "p99_response_time": 9600.0,
+      "min_response_time": 0.7160940003814176,
+      "max_response_time": 20865.16068900528,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834302.6304677,
+    "config": {
+      "shared_buffers": "128MB",
+      "work_mem": "44MB",
+      "max_connections": 61,
+      "effective_cache_size": "882MB",
+      "maintenance_work_mem": "52MB"
+    },
+    "fitness": 74.80753524707058,
+    "metrics": {
+      "rps": 201.57430610733184,
+      "total_requests": 5858,
+      "total_failures": 3684,
+      "failure_rate": 62.88835780129737,
+      "avg_response_time": 2002.7218301556782,
+      "median_response_time": 85.0,
+      "p95_response_time": 7200.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.6366130037349649,
+      "max_response_time": 17037.711240001954,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834376.9370563,
+    "config": {
+      "shared_buffers": "378MB",
+      "work_mem": "23MB",
+      "max_connections": 184,
+      "effective_cache_size": "775MB",
+      "maintenance_work_mem": "124MB"
+    },
+    "fitness": 72.91397355949776,
+    "metrics": {
+      "rps": 200.53923449964748,
+      "total_requests": 5828,
+      "total_failures": 3709,
+      "failure_rate": 63.64104323953329,
+      "avg_response_time": 2141.707138867644,
+      "median_response_time": 53.0,
+      "p95_response_time": 7900.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.6214579989318736,
+      "max_response_time": 12153.820624997024,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834452.9923913,
+    "config": {
+      "shared_buffers": "144MB",
+      "work_mem": "51MB",
+      "max_connections": 159,
+      "effective_cache_size": "622MB",
+      "maintenance_work_mem": "111MB"
+    },
+    "fitness": 71.70900734540753,
+    "metrics": {
+      "rps": 200.57886371147086,
+      "total_requests": 5832,
+      "total_failures": 3747,
+      "failure_rate": 64.24897119341564,
+      "avg_response_time": 2009.3879491928863,
+      "median_response_time": 17.0,
+      "p95_response_time": 7500.0,
+      "p99_response_time": 9500.0,
+      "min_response_time": 0.6136349984444678,
+      "max_response_time": 14551.5845359987,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834528.1625657,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 76.85577976830554,
+    "metrics": {
+      "rps": 199.22641926511076,
+      "total_requests": 5791,
+      "total_failures": 3557,
+      "failure_rate": 61.42289759972371,
+      "avg_response_time": 1943.3242577129615,
+      "median_response_time": 15.0,
+      "p95_response_time": 7100.0,
+      "p99_response_time": 12000.0,
+      "min_response_time": 0.6045560003258288,
+      "max_response_time": 22084.073097001237,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834604.188906,
+    "config": {
+      "shared_buffers": "416MB",
+      "work_mem": "34MB",
+      "max_connections": 102,
+      "effective_cache_size": "454MB",
+      "maintenance_work_mem": "88MB"
+    },
+    "fitness": 67.40075272591108,
+    "metrics": {
+      "rps": 200.00141727239736,
+      "total_requests": 5816,
+      "total_failures": 3856,
+      "failure_rate": 66.29986244841815,
+      "avg_response_time": 2040.475537213733,
+      "median_response_time": 160.0,
+      "p95_response_time": 6600.0,
+      "p99_response_time": 8000.0,
+      "min_response_time": 0.6857829939690419,
+      "max_response_time": 10299.57016499975,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834678.8826761,
+    "config": {
+      "shared_buffers": "496MB",
+      "work_mem": "54MB",
+      "max_connections": 73,
+      "effective_cache_size": "491MB",
+      "maintenance_work_mem": "45MB"
+    },
+    "fitness": 66.39377066744814,
+    "metrics": {
+      "rps": 198.1831682235181,
+      "total_requests": 5758,
+      "total_failures": 3829,
+      "failure_rate": 66.4987843001042,
+      "avg_response_time": 2078.572788913609,
+      "median_response_time": 1100.0,
+      "p95_response_time": 6600.0,
+      "p99_response_time": 8700.0,
+      "min_response_time": 0.6818019974161871,
+      "max_response_time": 12696.867011996801,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834753.837218,
+    "config": {
+      "shared_buffers": "405MB",
+      "work_mem": "36MB",
+      "max_connections": 144,
+      "effective_cache_size": "868MB",
+      "maintenance_work_mem": "48MB"
+    },
+    "fitness": 70.04178173416506,
+    "metrics": {
+      "rps": 198.11916552409457,
+      "total_requests": 5759,
+      "total_failures": 3723,
+      "failure_rate": 64.64664004167389,
+      "avg_response_time": 2105.1328465031006,
+      "median_response_time": 73.0,
+      "p95_response_time": 7600.0,
+      "p99_response_time": 9300.0,
+      "min_response_time": 0.6593819998670369,
+      "max_response_time": 10859.180594001373,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834831.006999,
+    "config": {
+      "shared_buffers": "185MB",
+      "work_mem": "51MB",
+      "max_connections": 159,
+      "effective_cache_size": "622MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 71.00558209176852,
+    "metrics": {
+      "rps": 196.22860477298818,
+      "total_requests": 5704,
+      "total_failures": 3640,
+      "failure_rate": 63.8148667601683,
+      "avg_response_time": 2011.7766988684994,
+      "median_response_time": 18.0,
+      "p95_response_time": 7600.0,
+      "p99_response_time": 9600.0,
+      "min_response_time": 0.6344490029732697,
+      "max_response_time": 15815.685269000824,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834906.3760037,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "111MB"
+    },
+    "fitness": 71.6283453438447,
+    "metrics": {
+      "rps": 198.23368197465572,
+      "total_requests": 5762,
+      "total_failures": 3680,
+      "failure_rate": 63.86671294689344,
+      "avg_response_time": 2041.1528805096493,
+      "median_response_time": 12.0,
+      "p95_response_time": 8100.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.6239020003704354,
+      "max_response_time": 18498.416622998775,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765834980.9124966,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "117MB"
+    },
+    "fitness": 74.67775733865862,
+    "metrics": {
+      "rps": 200.4363390199741,
+      "total_requests": 5827,
+      "total_failures": 3656,
+      "failure_rate": 62.742406040844344,
+      "avg_response_time": 2135.1568957050413,
+      "median_response_time": 22.0,
+      "p95_response_time": 8100.0,
+      "p99_response_time": 10000.0,
+      "min_response_time": 0.7271990034496412,
+      "max_response_time": 18284.362450998742,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835055.9146569,
+    "config": {
+      "shared_buffers": "411MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 71.64503477405758,
+    "metrics": {
+      "rps": 195.9672102237172,
+      "total_requests": 5703,
+      "total_failures": 3618,
+      "failure_rate": 63.44029458179905,
+      "avg_response_time": 1919.5071638607358,
+      "median_response_time": 15.0,
+      "p95_response_time": 7500.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.589679999393411,
+      "max_response_time": 24795.82852099702,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835130.012636,
+    "config": {
+      "shared_buffers": "327MB",
+      "work_mem": "49MB",
+      "max_connections": 78,
+      "effective_cache_size": "436MB",
+      "maintenance_work_mem": "126MB"
+    },
+    "fitness": 74.53604762640855,
+    "metrics": {
+      "rps": 199.3822068085924,
+      "total_requests": 5794,
+      "total_failures": 3628,
+      "failure_rate": 62.616499827407665,
+      "avg_response_time": 2002.5420861063496,
+      "median_response_time": 77.0,
+      "p95_response_time": 7000.0,
+      "p99_response_time": 8700.0,
+      "min_response_time": 0.6263469986151904,
+      "max_response_time": 18381.03321199742,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835206.1800354,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "980MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 69.80163021444105,
+    "metrics": {
+      "rps": 199.3251086557277,
+      "total_requests": 5794,
+      "total_failures": 3765,
+      "failure_rate": 64.98101484294098,
+      "avg_response_time": 2095.2393836889933,
+      "median_response_time": 51.0,
+      "p95_response_time": 7400.0,
+      "p99_response_time": 9100.0,
+      "min_response_time": 0.6311659963103011,
+      "max_response_time": 11384.564011998009,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835281.1175313,
+    "config": {
+      "shared_buffers": "128MB",
+      "work_mem": "28MB",
+      "max_connections": 93,
+      "effective_cache_size": "882MB",
+      "maintenance_work_mem": "52MB"
+    },
+    "fitness": 70.11160520375277,
+    "metrics": {
+      "rps": 199.94536282836663,
+      "total_requests": 5812,
+      "total_failures": 3774,
+      "failure_rate": 64.93461803165864,
+      "avg_response_time": 2147.7454385256265,
+      "median_response_time": 1400.0,
+      "p95_response_time": 6500.0,
+      "p99_response_time": 9000.0,
+      "min_response_time": 0.7936190013424493,
+      "max_response_time": 11406.60760299943,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835356.2485645,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 72.11882218047883,
+    "metrics": {
+      "rps": 201.94645867609523,
+      "total_requests": 5872,
+      "total_failures": 3775,
+      "failure_rate": 64.28814713896458,
+      "avg_response_time": 2038.0831023579237,
+      "median_response_time": 62.0,
+      "p95_response_time": 7300.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.7313200039789081,
+      "max_response_time": 14819.923824004945,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835432.9274166,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "20MB",
+      "max_connections": 154,
+      "effective_cache_size": "648MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 72.14210196729731,
+    "metrics": {
+      "rps": 199.53466447798016,
+      "total_requests": 5800,
+      "total_failures": 3703,
+      "failure_rate": 63.8448275862069,
+      "avg_response_time": 2067.070324272127,
+      "median_response_time": 43.0,
+      "p95_response_time": 7000.0,
+      "p99_response_time": 9000.0,
+      "min_response_time": 0.682639998558443,
+      "max_response_time": 14899.57021799637,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835508.567723,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "722MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 75.44169601146356,
+    "metrics": {
+      "rps": 201.44099813070048,
+      "total_requests": 5869,
+      "total_failures": 3671,
+      "failure_rate": 62.54898619867099,
+      "avg_response_time": 2101.2803398899655,
+      "median_response_time": 74.0,
+      "p95_response_time": 7200.0,
+      "p99_response_time": 9800.0,
+      "min_response_time": 0.7716889958828688,
+      "max_response_time": 11337.172785999428,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835582.7266614,
+    "config": {
+      "shared_buffers": "510MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 68.6016248882439,
+    "metrics": {
+      "rps": 199.7781254903127,
+      "total_requests": 5801,
+      "total_failures": 3809,
+      "failure_rate": 65.66109291501465,
+      "avg_response_time": 2082.2939006547003,
+      "median_response_time": 57.0,
+      "p95_response_time": 7700.0,
+      "p99_response_time": 9200.0,
+      "min_response_time": 0.6507910002255812,
+      "max_response_time": 11332.469319000666,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835656.8927984,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "767MB",
+      "maintenance_work_mem": "32MB"
+    },
+    "fitness": 71.0666805256975,
+    "metrics": {
+      "rps": 201.56781977676042,
+      "total_requests": 5857,
+      "total_failures": 3792,
+      "failure_rate": 64.74304251323203,
+      "avg_response_time": 2001.1546032047627,
+      "median_response_time": 60.0,
+      "p95_response_time": 7800.0,
+      "p99_response_time": 9500.0,
+      "min_response_time": 0.6025299953762442,
+      "max_response_time": 13141.617661000055,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835733.0011837,
+    "config": {
+      "shared_buffers": "346MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "353MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 66.11897408794454,
+    "metrics": {
+      "rps": 198.8387888110649,
+      "total_requests": 5777,
+      "total_failures": 3856,
+      "failure_rate": 66.74744677168081,
+      "avg_response_time": 2035.8649496196072,
+      "median_response_time": 80.0,
+      "p95_response_time": 7000.0,
+      "p99_response_time": 8900.0,
+      "min_response_time": 0.6330519972834736,
+      "max_response_time": 10045.401650997519,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835809.7401083,
+    "config": {
+      "shared_buffers": "459MB",
+      "work_mem": "62MB",
+      "max_connections": 154,
+      "effective_cache_size": "766MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 73.41777866515868,
+    "metrics": {
+      "rps": 198.9473795989766,
+      "total_requests": 5780,
+      "total_failures": 3647,
+      "failure_rate": 63.09688581314879,
+      "avg_response_time": 2018.255458778717,
+      "median_response_time": 13.0,
+      "p95_response_time": 7400.0,
+      "p99_response_time": 10000.0,
+      "min_response_time": 0.6643410015385598,
+      "max_response_time": 25898.56358299585,
+      "valid": false
+    }
+  },
+  {
+    "timestamp": 1765835884.162482,
+    "config": {
+      "shared_buffers": "139MB",
+      "work_mem": "63MB",
+      "max_connections": 154,
+      "effective_cache_size": "707MB",
+      "maintenance_work_mem": "76MB"
+    },
+    "fitness": 70.38799159000268,
+    "metrics": {
+      "rps": 199.98308656534,
+      "total_requests": 5813,
+      "total_failures": 3767,
+      "failure_rate": 64.80302769654223,
+      "avg_response_time": 1946.4686261854124,
+      "median_response_time": 46.0,
+      "p95_response_time": 6700.0,
+      "p99_response_time": 11000.0,
+      "min_response_time": 0.6530270038638264,
+      "max_response_time": 13614.030675998947,
+      "valid": false
+    }
   }
 ]

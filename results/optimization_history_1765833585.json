@@ -1,0 +1,77 @@
+[
+  {
+    "generation": 0,
+    "best_fitness": 77.51593089696912,
+    "avg_fitness": 74.21339070759723,
+    "best_individual": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "best_metrics": {
+      "rps": 78.96096822394325,
+      "total_requests": 2295,
+      "total_failures": 42,
+      "failure_rate": 1.8300653594771243,
+      "avg_response_time": 1285.152326155527,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.6759450008976273,
+      "max_response_time": 3836.869808998017,
+      "valid": false
+    }
+  },
+  {
+    "generation": 1,
+    "best_fitness": 77.51593089696912,
+    "avg_fitness": 75.20889999257514,
+    "best_individual": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "best_metrics": {
+      "rps": 78.96096822394325,
+      "total_requests": 2295,
+      "total_failures": 42,
+      "failure_rate": 1.8300653594771243,
+      "avg_response_time": 1285.152326155527,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.6759450008976273,
+      "max_response_time": 3836.869808998017,
+      "valid": false
+    }
+  },
+  {
+    "generation": 2,
+    "best_fitness": 77.51593089696912,
+    "avg_fitness": 75.51518912285455,
+    "best_individual": {
+      "shared_buffers": "222MB",
+      "work_mem": "42MB",
+      "max_connections": 93,
+      "effective_cache_size": "1014MB",
+      "maintenance_work_mem": "86MB"
+    },
+    "best_metrics": {
+      "rps": 78.96096822394325,
+      "total_requests": 2295,
+      "total_failures": 42,
+      "failure_rate": 1.8300653594771243,
+      "avg_response_time": 1285.152326155527,
+      "median_response_time": 1300.0,
+      "p95_response_time": 2800.0,
+      "p99_response_time": 3300.0,
+      "min_response_time": 1.6759450008976273,
+      "max_response_time": 3836.869808998017,
+      "valid": false
+    }
+  }
+]

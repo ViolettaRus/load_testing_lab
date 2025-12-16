@@ -38,12 +38,10 @@ class ConfigManager:
         
         with open(self.postgresql_conf, 'r', encoding='utf-8') as f:
             for line in f:
-                # Пропускаем комментарии и пустые строки
                 line = line.strip()
                 if not line or line.startswith('#'):
                     continue
                 
-                # Парсим формат: параметр = значение
                 match = re.match(r'^(\w+)\s*=\s*(.+)$', line)
                 if match:
                     param_name = match.group(1)
@@ -54,51 +52,42 @@ class ConfigManager:
     
     def _write_postgresql_config(self, config: Dict[str, Any]):
         """Запись параметров в postgresql.conf."""
-        # Читаем текущий файл, чтобы сохранить комментарии и структуру
         lines = []
         if os.path.exists(self.postgresql_conf):
             with open(self.postgresql_conf, 'r', encoding='utf-8') as f:
                 lines = f.readlines()
         
-        # Если файл не существует, используем шаблон
         if not lines:
             template_path = "postgres/postgresql.conf.template"
             if os.path.exists(template_path):
                 with open(template_path, 'r', encoding='utf-8') as f:
                     lines = f.readlines()
         
-        # Обновляем значения параметров
         updated_lines = []
         updated_params = set()
         
         for line in lines:
             stripped = line.strip()
-            # Если это комментарий или пустая строка, сохраняем как есть
             if not stripped or stripped.startswith('#'):
                 updated_lines.append(line)
                 continue
             
-            # Парсим параметр
             match = re.match(r'^(\w+)\s*=\s*(.+)$', stripped)
             if match:
                 param_name = match.group(1)
                 if param_name in config:
-                    # Обновляем значение
                     indent = len(line) - len(line.lstrip())
                     updated_lines.append(' ' * indent + f"{param_name} = {config[param_name]}\n")
                     updated_params.add(param_name)
                 else:
-                    # Сохраняем существующее значение
                     updated_lines.append(line)
             else:
                 updated_lines.append(line)
         
-        # Добавляем параметры, которых не было в файле
         for param_name, param_value in config.items():
             if param_name not in updated_params:
                 updated_lines.append(f"{param_name} = {param_value}\n")
         
-        # Записываем обновленный файл
         with open(self.postgresql_conf, 'w', encoding='utf-8') as f:
             f.writelines(updated_lines)
     
@@ -107,12 +96,10 @@ class ConfigManager:
         postgres_config = self._read_postgresql_config()
         
         config = {}
-        
-        # Извлекаем оптимизируемые параметры PostgreSQL с значениями по умолчанию
+
         config['shared_buffers'] = postgres_config.get('shared_buffers', '128MB')
         config['work_mem'] = postgres_config.get('work_mem', '4MB')
         
-        # Преобразуем max_connections в число
         max_conn_str = postgres_config.get('max_connections', '100')
         try:
             config['max_connections'] = int(max_conn_str)
@@ -132,7 +119,6 @@ class ConfigManager:
         
         for param in postgres_params:
             if param in config:
-                # Преобразуем max_connections в строку для записи в файл
                 if param == 'max_connections':
                     postgres_config[param] = str(config[param])
                 else:
@@ -140,7 +126,6 @@ class ConfigManager:
         
         if postgres_config:
             self._write_postgresql_config(postgres_config)
-            # Проверяем, что файл был записан корректно
             if not os.path.exists(self.postgresql_conf):
                 raise RuntimeError(f"Конфигурационный файл {self.postgresql_conf} не был создан")
     
@@ -149,14 +134,12 @@ class ConfigManager:
         
         print("    Остановка системы...")
         if reset_state:
-            # Сначала останавливаем контейнеры корректно
             subprocess.run(['docker', 'compose', 'stop'], 
                           cwd=compose_dir,
                           capture_output=True,
                           text=True,
                           timeout=30)
             time.sleep(2)
-            # Затем удаляем контейнеры и volumes
             result = subprocess.run(['docker', 'compose', 'down', '-v'], 
                                   cwd=compose_dir,
                                   capture_output=True,
@@ -235,12 +218,10 @@ class ConfigManager:
         elif value.endswith('GB'):
             return int(value[:-2]) * 1024 * 1024 * 1024
         else:
-            # Предполагаем байты
             return int(value)
     
     def validate_config(self, config: Dict[str, Any]) -> tuple[bool, str]:
         """Валидация параметров PostgreSQL."""
-        # Валидация shared_buffers: 128MB - 512MB
         if 'shared_buffers' in config:
             value = config['shared_buffers']
             if not isinstance(value, str):
@@ -254,7 +235,6 @@ class ConfigManager:
             except (ValueError, AttributeError):
                 return False, f"shared_buffers имеет неверный формат: {value}"
         
-        # Валидация work_mem: 4MB - 64MB
         if 'work_mem' in config:
             value = config['work_mem']
             if not isinstance(value, str):
@@ -268,7 +248,6 @@ class ConfigManager:
             except (ValueError, AttributeError):
                 return False, f"work_mem имеет неверный формат: {value}"
         
-        # Валидация max_connections: 10 - 200
         if 'max_connections' in config:
             value = config['max_connections']
             if not isinstance(value, int):
@@ -276,7 +255,6 @@ class ConfigManager:
             if value < 10 or value > 200:
                 return False, f"max_connections должен быть от 10 до 200 (текущее: {value})"
         
-        # Валидация effective_cache_size: 256MB - 1GB
         if 'effective_cache_size' in config:
             value = config['effective_cache_size']
             if not isinstance(value, str):
@@ -290,7 +268,6 @@ class ConfigManager:
             except (ValueError, AttributeError):
                 return False, f"effective_cache_size имеет неверный формат: {value}"
         
-        # Валидация maintenance_work_mem: 32MB - 128MB
         if 'maintenance_work_mem' in config:
             value = config['maintenance_work_mem']
             if not isinstance(value, str):

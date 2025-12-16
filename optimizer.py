@@ -47,27 +47,18 @@ class GeneticOptimizer:
             num = int(match.group(1))
             unit = match.group(2)
             return num, unit
-        # Fallback для старых форматов (M, G)
-        if value.endswith('M'):
-            return int(value[:-1]), 'MB'
-        elif value.endswith('G'):
-            return int(value[:-1]), 'GB'
-        return int(value), 'MB'
     
     def _generate_memory_value(self, min_val: str, max_val: str) -> str:
         """Генерация случайного значения памяти в указанном диапазоне."""
         min_num, min_unit = self._parse_memory_value(min_val)
         max_num, max_unit = self._parse_memory_value(max_val)
-        
-        # Конвертируем в байты для сравнения
+
         unit_multipliers = {'KB': 1, 'MB': 1024, 'GB': 1024 * 1024}
         min_bytes = min_num * unit_multipliers.get(min_unit, 1024)
         max_bytes = max_num * unit_multipliers.get(max_unit, 1024 * 1024)
         
-        # Генерируем случайное значение в байтах
         random_bytes = random.randint(min_bytes, max_bytes)
         
-        # Выбираем подходящую единицу измерения
         if random_bytes >= unit_multipliers['GB'] and max_unit == 'GB':
             value = random_bytes // unit_multipliers['GB']
             unit = 'GB'
@@ -90,7 +81,6 @@ class GeneticOptimizer:
                 else:
                     genes[param_name] = random.uniform(min_val, max_val)
             elif isinstance(min_val, str):
-                # Обработка строковых значений с единицами измерения (MB, GB, KB)
                 if re.match(r'^\d+(KB|MB|GB)$', min_val.upper()):
                     genes[param_name] = self._generate_memory_value(min_val, max_val)
                 else:
@@ -151,7 +141,6 @@ class GeneticOptimizer:
                     else:
                         individual.genes[param_name] = random.uniform(min_val, max_val)
                 elif isinstance(min_val, str):
-                    # Обработка строковых значений с единицами измерения (MB, GB, KB)
                     if re.match(r'^\d+(KB|MB|GB)$', min_val.upper()):
                         individual.genes[param_name] = self._generate_memory_value(min_val, max_val)
                     else:

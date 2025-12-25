@@ -1,6 +1,3 @@
-"""
-Менеджер конфигураций для управления postgresql.conf и перезапуска системы.
-"""
 import yaml
 import subprocess
 import time
@@ -11,7 +8,6 @@ from typing import Dict, Any, Optional
 
 
 class ConfigManager:
-    """Управление конфигурациями PostgreSQL и перезапуск системы."""
     
     def __init__(self, compose_file: str = "docker-compose.yml", target_url: str = "http://localhost:8080", 
                  postgresql_conf: str = "postgresql.conf"):
@@ -19,15 +15,6 @@ class ConfigManager:
         self.target_url = target_url
         self.postgresql_conf = postgresql_conf
         self.compose_data = None
-        self._load_compose()
-    
-    def _load_compose(self):
-        with open(self.compose_file, 'r', encoding='utf-8') as f:
-            self.compose_data = yaml.safe_load(f)
-    
-    def _save_compose(self):
-        with open(self.compose_file, 'w', encoding='utf-8') as f:
-            yaml.dump(self.compose_data, f, default_flow_style=False, allow_unicode=True, sort_keys=False)
     
     def _read_postgresql_config(self) -> Dict[str, Any]:
         """Парсинг postgresql.conf и извлечение параметров."""

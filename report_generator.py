@@ -1,9 +1,7 @@
-import json
 import os
 import matplotlib
-matplotlib.use('Agg')  # Для работы без GUI
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-import numpy as np
 from pathlib import Path
 from typing import Dict, Any, List
 from datetime import datetime
@@ -75,13 +73,11 @@ class ReportGenerator:
         generations = [h['generation'] for h in history]
         
         def _to_numeric(v):
-            """Преобразование значений параметров к числовому виду для графиков."""
             try:
                 if isinstance(v, (int, float)):
                     return float(v)
                 if isinstance(v, str):
                     s = v.strip().upper()
-                    # Обрабатываем значения с суффиксами
                     if s.endswith(("MB", "M")):
                         return float(s.replace("MB", "").replace("M", ""))
                     if s.endswith(("GB", "G")):
@@ -90,7 +86,6 @@ class ReportGenerator:
                     if s.endswith(("KB", "K")):
                         base = float(s.replace("KB", "").replace("K", ""))
                         return base / 1024
-                # если не смогли преобразовать — пропускаем
                 return None
             except Exception:
                 return None
@@ -102,7 +97,6 @@ class ReportGenerator:
             for h in history:
                 value = h['best_individual'][param_name]
                 num_val = _to_numeric(value)
-                # пропускаем неподдающиеся значения, чтобы не падать
                 param_values.append(num_val if num_val is not None else 0.0)
             
             ax.plot(generations, param_values, 'g-o', linewidth=2)
@@ -120,7 +114,6 @@ class ReportGenerator:
         plt.close()
     
     def _plot_improvement(self, history: List[Dict[str, Any]], initial_rps: float, output_dir: Path):
-        """График улучшения относительно начальной конфигурации."""
         generations = [h['generation'] for h in history]
         improvements = [(h['best_fitness'] - initial_rps) / initial_rps * 100 for h in history]
         
@@ -144,7 +137,6 @@ class ReportGenerator:
                              initial_config: Dict[str, Any],
                              initial_rps: float,
                              output_dir: Path) -> Path:
-        """Генерация HTML отчета."""
         best_rps = history[-1]['best_fitness'] if history else initial_rps
         improvement = ((best_rps - initial_rps) / initial_rps * 100) if initial_rps > 0 else 0
         

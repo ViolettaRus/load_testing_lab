@@ -8,8 +8,8 @@ import re
 class Individual:
     def __init__(self, genes: Dict[str, Any]):
         self.genes = genes
-        self.fitness = 0.0  # Приспособленность (RPS)
-        self.metrics = {}  # Дополнительные метрики
+        self.fitness = 0.0
+        self.metrics = {}
     
     def __repr__(self):
         return f"Individual(fitness={self.fitness:.2f}, genes={self.genes})"
@@ -40,7 +40,6 @@ class GeneticOptimizer:
         self.history: List[Dict[str, Any]] = []
     
     def _parse_memory_value(self, value: str) -> Tuple[int, str]:
-        """Парсинг значения памяти: возвращает (число, единица_измерения)."""
         value = value.strip().upper()
         match = re.match(r'^(\d+)(KB|MB|GB)$', value)
         if match:
@@ -49,7 +48,6 @@ class GeneticOptimizer:
             return num, unit
     
     def _generate_memory_value(self, min_val: str, max_val: str) -> str:
-        """Генерация случайного значения памяти в указанном диапазоне."""
         min_num, min_unit = self._parse_memory_value(min_val)
         max_num, max_unit = self._parse_memory_value(max_val)
 

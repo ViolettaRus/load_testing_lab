@@ -22,9 +22,6 @@ def fitness_function_wrapper(config: dict,
                             test_duration: str = "30s",
                             stabilization_delay: int = 10,
                             fixed_replicas: Optional[int] = None) -> tuple[float, dict]:
-    """
-    Обертка для функции приспособленности, которая интегрирует все компоненты.
-    """
     try:
         config_str = ", ".join([f"{k}={v}" for k, v in sorted(config.items())])
         print(f"  Конфигурация: {config_str}")
@@ -53,7 +50,7 @@ def fitness_function_wrapper(config: dict,
                     response2 = requests.get(f"{target_url}/api/posts", timeout=5)
                     if response2.status_code == 200:
                         api_ready = True
-                        print(f"      ✓ API готов к тестированию")
+                        print(f"      API готов к тестированию")
                         break
                     else:
                         last_error = f"/api/posts returned status {response2.status_code}: {response2.text[:200]}"
@@ -134,7 +131,6 @@ def fitness_function_wrapper(config: dict,
 
 
 def _save_tested_config(record: dict):
-    """Сохранение протестированной конфигурации в файл."""
     results_dir = Path("results")
     results_dir.mkdir(exist_ok=True)
     configs_file = results_dir / "tested_configs.json"
@@ -159,9 +155,8 @@ def _save_tested_config(record: dict):
 
 
 def main():
-    """Главная функция."""
     parser = argparse.ArgumentParser(
-        description='Автоматизированный поиск оптимальных конфигураций системы'
+        description='Autooptimize configuration'
     )
     parser.add_argument('--target-url', type=str, default='http://localhost:8080',
                        help='URL целевой системы (по умолчанию: http://localhost:8080)')
@@ -234,7 +229,7 @@ def main():
         tournament_size=3,
         initial_config=initial_config
     )
-    
+
     best_individual = optimizer.run(
         max_generations=args.generations,
         convergence_threshold=0.01

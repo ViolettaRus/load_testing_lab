@@ -1,7 +1,7 @@
 {
-  "shared_buffers": "346MB",
-  "work_mem": "62MB",
-  "max_connections": 154,
-  "effective_cache_size": "766MB",
-  "maintenance_work_mem": "76MB"
+  "shared_buffers": "170MB",
+  "work_mem": "8MB",
+  "max_connections": 180,
+  "effective_cache_size": "854MB",
+  "maintenance_work_mem": "95MB"
 }

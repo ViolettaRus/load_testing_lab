@@ -1,18 +1,12 @@
-"""
-Сборщик метрик для извлечения RPS и других метрик из результатов Locust.
-"""
 import csv
-import json
 import re
-from typing import Dict, Any, Optional, List
+from typing import Dict, Any, Optional
 from pathlib import Path
 
 
 class MetricsCollector:
-    """Извлечение метрик из результатов нагрузочного тестирования Locust."""
     
     def __init__(self):
-        """Инициализация сборщика метрик."""
         pass
     
     def extract_metrics(self, stats_csv_path: str, failures_csv_path: Optional[str] = None) -> Dict[str, Any]:

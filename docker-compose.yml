@@ -18,8 +18,8 @@ services:
     deploy:
       resources:
         limits:
-          cpus: '0.5'
-          memory: 512M
+          cpus: '1.5'
+          memory: 1024M
 
   # Экземпляры бэкенда
   backend:
@@ -32,12 +32,16 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    restart: unless-stopped
     deploy:
       replicas: 2
       resources:
         limits:
-          cpus: '0.3'
-          memory: 256M
+          cpus: '2.5'
+          memory: 2048M
+        reservations:
+          cpus: '1.0'
+          memory: 1024M
 
   
   # Nginx (Балансировщик нагрузки и фронтенд)
